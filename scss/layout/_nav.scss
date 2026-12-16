@@ -12,7 +12,7 @@
 .nav-list {
   gap: 0.25rem;
 
-  @include m.respond-up('lg') {
+  @include m.respond-up('xl') {
     gap: 0.5rem;
   }
 

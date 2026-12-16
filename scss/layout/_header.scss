@@ -124,7 +124,7 @@ a.navbar-brand.brand-container .brand-text-group .brand-subtitle {
   padding-top: 0.75rem;
   border-top: 1px solid v.$color-border;
 
-  @include m.respond-up('lg') {
+  @include m.respond-up('xl') {
     margin-top: 0;
     padding-top: 0;
     border-top: none;
@@ -139,9 +139,30 @@ a.navbar-brand.brand-container .brand-text-group .brand-subtitle {
     justify-content: flex-start;
   }
 
-  @include m.respond-up('lg') {
+  @include m.respond-up('xl') {
     margin-top: 0;
     justify-content: flex-start;
     flex-shrink: 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .main-header.navbar .container-xl {
+    gap: 0.4rem;
+  }
+
+  .main-header .brand-logo {
+    height: 32px;
+  }
+
+  a.navbar-brand.brand-container .brand-text-group .brand-subtitle {
+    font-size: 12px !important;
+  }
+}
+
+@media (max-width: 1199.98px) {
+  .main-header .navbar-collapse {
+    max-height: 70vh;
+    overflow-y: auto;
   }
 }

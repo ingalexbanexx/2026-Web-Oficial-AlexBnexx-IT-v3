@@ -75,14 +75,12 @@
 
 html {
   scroll-behavior: smooth;
-  overflow-x: clip;
   max-width: 100%;
 }
 
 body {
   margin: 0;
   padding: 0;
-  overflow-x: clip;
   max-width: 100%;
   min-height: 100vh;
 }
@@ -885,7 +883,7 @@ a.navbar-brand.brand-container .brand-text-group .brand-subtitle {
   padding-top: 0.75rem;
   border-top: 1px solid #1e3150;
 }
-@media (min-width: 992px) {
+@media (min-width: 1200px) {
   .navbar-collapse {
     margin-top: 0;
     padding-top: 0;
@@ -904,7 +902,7 @@ a.navbar-brand.brand-container .brand-text-group .brand-subtitle {
 .header-actions-zone .social-list {
   justify-content: flex-start;
 }
-@media (min-width: 992px) {
+@media (min-width: 1200px) {
   .header-actions-zone {
     margin-top: 0;
     justify-content: flex-start;
@@ -912,10 +910,27 @@ a.navbar-brand.brand-container .brand-text-group .brand-subtitle {
   }
 }
 
+@media (max-width: 380px) {
+  .main-header.navbar .container-xl {
+    gap: 0.4rem;
+  }
+  .main-header .brand-logo {
+    height: 32px;
+  }
+  a.navbar-brand.brand-container .brand-text-group .brand-subtitle {
+    font-size: 12px !important;
+  }
+}
+@media (max-width: 1199.98px) {
+  .main-header .navbar-collapse {
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+}
 .nav-list {
   gap: 0.25rem;
 }
-@media (min-width: 992px) {
+@media (min-width: 1200px) {
   .nav-list {
     gap: 0.5rem;
   }
@@ -1269,5 +1284,3 @@ a.navbar-brand.brand-container .brand-text-group .brand-subtitle {
   color: #94a3b8;
   margin: 0;
 }
-
-/*# sourceMappingURL=styles.css.map */
