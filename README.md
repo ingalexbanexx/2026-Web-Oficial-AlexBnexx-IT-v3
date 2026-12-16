@@ -1,171 +1,67 @@
-# Alexbanexx IT | Sitio Web Oficial — V3
+# Alexbanexx IT · Proyecto final de Desarrollo Web
 
-![HTML5](https://img.shields.io/badge/HTML5-semántico-E34F26?logo=html5&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-Sass-CC6699?logo=sass&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.3-7952B3?logo=bootstrap&logoColor=white)
-![Estado](https://img.shields.io/badge/estado-en%20desarrollo-00d8f5)
+Portafolio del Ing. Marcelo Alejandro Banega en San Salvador de Jujuy, Argentina. Presenta su trayectoria, servicios de consultoría informática y proyectos de infraestructura y software.
 
-Sitio web oficial y portafolio profesional del **Ing. Marcelo Alejandro Banega (Alexbanexx IT)**. Presenta servicios de consultoría tecnológica, trayectoria, competencias y proyectos de ingeniería en sistemas.
+**[Ver sitio en Vercel](https://alexbanexx-it-v3.vercel.app/)** · [Repositorio público](https://github.com/ingalexbanexx/2026-Web-Oficial-AlexBnexx-IT-v3) · [Historial de commits](https://github.com/ingalexbanexx/2026-Web-Oficial-AlexBnexx-IT-v3/commits/main/)
 
-**Repositorio:** https://github.com/ingalexbanexx/2026-Web-Oficial-AlexBnexx-IT-v3
+## Ejecución local
 
-## Objetivo
+1. Instalá Git y Node.js 22 o 24 con npm. Abrí una terminal en la carpeta donde guardarás el proyecto.
+2. Cloná e instalá las versiones fijadas en el archivo de bloqueo.
 
-Desarrollar un sitio web estático, profesional, responsivo y accesible que permita:
+   ```sh
+   git clone https://github.com/ingalexbanexx/2026-Web-Oficial-AlexBnexx-IT-v3.git
+   cd 2026-Web-Oficial-AlexBnexx-IT-v3
+   npm ci
+   npm run build
+   ```
 
-- Presentar el perfil técnico, académico y profesional.
-- Difundir servicios de ingeniería y consultoría IT.
-- Exhibir proyectos y casos de aplicación.
-- Facilitar el contacto con instituciones, clientes y reclutadores.
-- Consolidar la identidad visual de Alexbanexx IT.
+3. Abrí la carpeta en VS Code. Sobre `index.html`, elegí **Open with Live Server**. También podés abrirlo directamente en el navegador. El CSS compilado ya está incluido.
+4. Para editar, ejecutá `npm run watch` y modificá los parciales de `scss/`. Detené el proceso con Ctrl+C. El comando de compilación es `sass --no-source-map scss/main.scss styles/style.css`. Guardá en Git tanto las fuentes como el CSS generado.
 
-## Páginas del sitio
+## Páginas
 
-| Página | Archivo | Contenido |
-| --- | --- | --- |
-| Inicio | `index.html` | Presentación, especializaciones y contacto |
-| Sobre mí | `pages/sobre-mi.html` | Trayectoria, experiencia y formación |
-| Servicios | `pages/servicios.html` | Gestión IT, redes, datos, desarrollo, seguridad y capacitación |
-| Proyectos | `pages/proyectos.html` | Portafolio y casos destacados |
-| Contacto | `pages/contacto.html` | Canales de comunicación y formulario |
+| Archivo | Contenido |
+| --- | --- |
+| [index.html](index.html) | Inicio, video y accesos destacados |
+| [pages/sobre-nosotros.html](pages/sobre-nosotros.html) | Sobre mí, formación y experiencia |
+| [pages/servicios.html](pages/servicios.html) | Catálogo de servicios |
+| [pages/productos.html](pages/productos.html) | Proyectos y casos de trabajo |
+| [pages/contacto.html](pages/contacto.html) | Canales de consulta y preparación de correo |
 
-La sección de proyectos incluye experiencias como Mesa de Ayuda UNJu Virtual, SISEXPOA y portales institucionales.
+Desde Inicio se usa `assets/` y desde las páginas internas, `../assets/`. El mismo criterio se aplica a `styles/`. Las imágenes de fondo se resuelven desde el CSS compilado. Las rutas antiguas de Proyectos y Sobre mí tienen redirecciones en [vercel.json](vercel.json).
 
-## Tecnologías
+## Evidencias de la rúbrica
 
-- **HTML5:** estructura semántica.
-- **CSS3 y Sass/SCSS:** diseño y estilos modulares.
-- **Bootstrap 5.3.3:** grillas, navegación y componentes responsivos.
-- **Bootstrap Icons 1.11.3:** iconografía.
-- **AOS 2.3.1:** animaciones al desplazarse.
-- **JavaScript:** interacciones de interfaz.
-- **Google Fonts:** Orbitron, Plus Jakarta Sans y JetBrains Mono.
-- **Node.js y npm:** gestión de la dependencia de desarrollo Sass.
+| Criterio | Dónde comprobarlo |
+| --- | --- |
+| 1. HTML semántico | Revisá en cada archivo la jerarquía de header, nav, main, section, article y footer. |
+| 2. SEO | Compará title, description y keywords de los cinco head. La prueba exige cinco valores distintos para cada campo. |
+| 3. Imágenes | Buscá los atributos alt en cada img. La prueba detecta ausencias y comprueba las rutas locales. |
+| 4. Bootstrap | En cada nav, navbar-expand-xl activa el menú colapsable por debajo de 1200 px. [Cabecera](scss/layout/_header.scss) personaliza el botón y [navegación](scss/layout/_nav.scss) anida enlaces y estados. |
+| 5. Responsive | Revisá las columnas en [secciones](scss/layout/_section.scss) y [proyectos](scss/layout/_projects.scss). Probá el menú y el ancho con el procedimiento inferior. |
+| 6. SCSS avanzado | [Variables](scss/utilities/_variables.scss), [mixins](scss/utilities/_mixins.scss) como flex-layout y respond-up, [placeholders](scss/utilities/_placeholders.scss) y @extend %btn-base en [botones](scss/components/_buttons.scss). |
+| 7. Entrada SCSS | [main.scss](scss/main.scss) contiene solo @use. La salida es [style.css](styles/style.css). |
+| 8. Animaciones | En Inicio, **Explorar proyectos** usa pulso-acento en [animaciones](scss/components/_animations.scss). En Servicios, las tarjetas del catálogo usan AOS con data-aos="fade-up" al desplazarse. |
+| 9. Producción | Usá el enlace de Vercel de la cabecera y recorré el menú. |
+| 10. GitHub | Abrí el repositorio en una ventana privada y consultá el historial enlazado arriba. |
 
-El sitio es estático: no necesita backend ni base de datos para servir sus páginas actuales. Algunas bibliotecas y fuentes se cargan desde CDN.
+## Pruebas reproducibles
 
-## Estructura del proyecto
+Después de compilar, ejecutá desde la raíz del proyecto lo siguiente.
 
-```text
-2026-Web-Oficial-AlexBnexx-IT-v3/
-├── index.html
-├── pages/
-│   ├── sobre-mi.html
-│   ├── servicios.html
-│   ├── proyectos.html
-│   └── contacto.html
-├── assets/
-│   ├── logo.png
-│   ├── perfil.png
-│   ├── banner-inicio.jpg
-│   ├── video-hero.mp4
-│   ├── cv-ing-marcelo-banega.pdf
-│   └── ... otros recursos
-├── scss/
-│   ├── main.scss
-│   ├── utilities/
-│   ├── base/
-│   ├── components/
-│   └── layout/
-├── styles/
-│   ├── styles.css
-│   └── styles.css.map
-├── package.json
-├── package-lock.json
-└── README.md
+```sh
+npx playwright install chromium
+npm test
+git diff --exit-code -- styles/style.css
 ```
 
-## Instalación y ejecución local
+[La prueba](tests/check.mjs) abre cada página en Chromium a 320, 375, 768, 992, 1024, 1200, 1280 y 1440 px. Compara el ancho del documento con el de la ventana y abre y cierra el menú cuando corresponde. Un cero junto a cada archivo indica que no se acumularon errores. El último comando comprueba que recompilar no cambió el CSS versionado.
 
-**Requisitos:** Git, Node.js, npm, un navegador moderno y opcionalmente Visual Studio Code con Live Server.
+La prueba local bloquea las solicitudes externas y usa movimiento reducido. Para completar la revisión visual, abrí el sitio publicado con movimiento habilitado, comprobá ambas animaciones y revisá que los textos no se superpongan. En DevTools → Red, recargá cada página y verificá que CSS, imágenes y scripts carguen sin errores. Desplazate hasta el pie para activar la carga diferida.
 
-1. Clonar el repositorio:
+## Publicación y alcance
 
-```bash
-git clone https://github.com/ingalexbanexx/2026-Web-Oficial-AlexBnexx-IT-v3.git
-cd 2026-Web-Oficial-AlexBnexx-IT-v3
-```
+El proyecto está vinculado a Vercel. Al actualizar main, revisá el despliegue de producción y confirmá que corresponda al último commit. La raíz del proyecto contiene el index y el CSS versionado. Para reconstruirlo se usa npm run build.
 
-2. Instalar las dependencias:
-
-```bash
-npm install
-```
-
-3. Abrir `index.html` con la extensión **Live Server** de VS Code, o ejecutar desde la raíz:
-
-```bash
-python -m http.server 5500
-```
-
-4. Visitar `http://localhost:5500`.
-
-**Nota:** el `package.json` actual no define scripts `dev` ni `build`. No ejecutar `npm run dev` ni `npm run build` sin configurarlos previamente.
-
-## Compilación SCSS
-
-El punto de entrada es `scss/main.scss` y el archivo CSS generado es `styles/styles.css`.
-
-Compilación única:
-
-```bash
-npx sass scss/main.scss styles/styles.css
-```
-
-Modo observación:
-
-```bash
-npx sass --watch scss/main.scss:styles/styles.css
-```
-
-La arquitectura Sass utiliza `@use` y separa utilidades, estilos base, componentes y layout.
-
-## Diseño UI/UX
-
-- **Identidad visual:** estética tecnológica oscura.
-- **Colores:** fondo `#080d16`, superficies `#0f172a`, cian `#00d8f5` y azul `#2563eb`.
-- **Tipografía:** Orbitron, Plus Jakarta Sans y JetBrains Mono.
-- **Responsive:** enfoque mobile-first con breakpoints de 576, 768, 992 y 1200 píxeles.
-- **Recursos destacados:** tarjetas, carruseles, animaciones y video en el hero (`assets/video-hero.mp4`).
-- **SEO:** títulos HTML individuales por página; revisar metadatos, accesibilidad e indexación antes de producción.
-
-## Despliegue en Vercel
-
-1. Ingresar a https://vercel.com y autenticarse con GitHub.
-2. Seleccionar **Add New → Project**.
-3. Importar el repositorio `2026-Web-Oficial-AlexBnexx-IT-v3`.
-4. Configurar:
-   - **Framework Preset:** `Other`
-   - **Root Directory:** `./`
-   - **Build Command:** vacío (sin compilación)
-   - **Output Directory:** raíz del proyecto (`.`)
-5. Presionar **Deploy**.
-6. Comprobar la página principal, las cuatro páginas internas, imágenes, video y estilos.
-
-El CSS compilado ya está en `styles/styles.css`. Si se modifican archivos SCSS, se debe compilar y subir también el CSS resultante.
-
-**URL pública:** pendiente de completar después del despliegue.
-
-## Estado y mejoras recomendadas
-
-- [ ] Agregar `.gitignore` y dejar de versionar `node_modules/`.
-- [ ] Integrar el formulario de contacto con un servicio de recepción: actualmente declara `action="#"`.
-- [ ] Revisar navegación, enlaces y experiencia móvil.
-- [ ] Auditar accesibilidad, rendimiento y SEO.
-- [ ] Publicar el sitio en Vercel y registrar su URL.
-- [ ] Definir una licencia explícita para el código y los recursos.
-
-## Autor y contacto
-
-**Ing. Marcelo Alejandro Banega**  
-**Alexbanexx IT — Consultoría, Ingeniería de Sistemas y Soluciones Tecnológicas**  
-Jujuy, Argentina
-
-- **GitHub:** https://github.com/ingalexbanexx
-- **LinkedIn:** https://www.linkedin.com/in/ingalejandrobanega
-- **CV profesional:** [Ver PDF](assets/cv-ing-marcelo-banega.pdf)
-- **Contacto:** [Formulario](pages/contacto.html)
-
----
-
-© 2026 Alexbanexx IT. Contenidos de autoría propia. Licencia de reutilización del repositorio pendiente de definición.
+Bootstrap 5.3.3, Bootstrap Icons 1.11.3 y AOS 2.3.1 están en `assets/vendor/` con sus licencias. Google Fonts y el mapa requieren Internet. El formulario prepara un mensaje con mailto y requiere una aplicación de correo configurada. El visitante debe confirmar el envío allí. El sitio estático no almacena consultas.
