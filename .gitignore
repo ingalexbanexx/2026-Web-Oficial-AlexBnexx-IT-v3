@@ -20,3 +20,4 @@ Thumbs.db
 # Archivos temporales
 *.log
 npm-debug.log*
+/dist/

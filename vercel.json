@@ -1,4 +1,8 @@
 {
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "mkdir -p dist && cp -R index.html pages styles assets dist/",
+  "outputDirectory": "dist",
   "redirects": [
     {"source": "/pages/proyectos.html", "destination": "/pages/productos.html", "permanent": true},
     {"source": "/pages/sobre-mi.html", "destination": "/pages/sobre-nosotros.html", "permanent": true}

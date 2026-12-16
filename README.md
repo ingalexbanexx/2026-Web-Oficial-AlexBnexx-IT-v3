@@ -62,6 +62,6 @@ La prueba local bloquea las solicitudes externas y usa movimiento reducido. Para
 
 ## Publicación y alcance
 
-El proyecto está vinculado a Vercel. Al actualizar main, revisá el despliegue de producción y confirmá que corresponda al último commit. La raíz del proyecto contiene el index y el CSS versionado. Para reconstruirlo se usa npm run build.
+El proyecto está vinculado a Vercel. Al actualizar main, revisá el despliegue de producción y confirmá que corresponda al último commit. Vercel copia index.html, pages, styles y assets a dist sin instalar dependencias. Antes de subir cambios SCSS, ejecutá `npm run build` e incluí el CSS actualizado en el commit.
 
 Bootstrap 5.3.3, Bootstrap Icons 1.11.3 y AOS 2.3.1 están en `assets/vendor/` con sus licencias. Google Fonts y el mapa requieren Internet. El formulario prepara un mensaje con mailto y requiere una aplicación de correo configurada. El visitante debe confirmar el envío allí. El sitio estático no almacena consultas.
